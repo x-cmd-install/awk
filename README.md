@@ -51,12 +51,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 4 | 0 | 1 | 2 |
-| 90d | 2026-09-11 | 0 | 1 | 4 | 0 | 1 | 5 |
-| last180d | 2026-06-13 | 0 | 2 | 4 | 0 | 2 | 6 |
-| 360d | 2025-12-15 | 0 | 6 | 4 | 1 | 4 | 14 |
-| last720d | 2024-12-20 | 0 | 7 | 4 | 11 | 5 | 37 |
+| 30d | 2026-11-11 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 4 | 0 | 1 | 2 |
+| 90d | 2026-09-12 | 0 | 1 | 4 | 0 | 1 | 5 |
+| last180d | 2026-06-14 | 0 | 2 | 4 | 0 | 2 | 6 |
+| 360d | 2025-12-16 | 0 | 6 | 4 | 1 | 4 | 14 |
+| last720d | 2024-12-21 | 0 | 7 | 4 | 11 | 5 | 37 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for awk lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:29:41Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:05:37Z._
