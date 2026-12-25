@@ -24,16 +24,6 @@ Total: **34,764** lines of code across **59** files in the top 5 languages.
 | Happy | 443 | 0 | 61 | 2 |
 | CHeader | 365 | 65 | 55 | 2 |
 
-## OpenSSF Scorecard
-
-Overall score: **3.9 / 10**
-
-Lowest-scoring checks:
-
-- **Dangerous-Workflow** (-1/10) — no workflows found
-- **Token-Permissions** (-1/10) — No tokens found
-- **Packaging** (-1/10) — packaging workflow not detected
-
 ## Source
 
 - **Upstream**: <https://github.com/onetrueawk/awk>
@@ -41,22 +31,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,249 · **Forks**: 183 · **Open issues**: 125 · **Contributors**: 24
+- **Stars**: 2,249 · **Forks**: 184 · **Open issues**: 125 · **Contributors**: 24
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 91 · **Open PRs**: 6 · **Closed issues**: 117 · **Open issues**: 8 · **Commits**: 423
+- **Releases**: 0 · **Merged PRs**: 91 · **Open PRs**: 7 · **Closed issues**: 117 · **Open issues**: 8 · **Commits**: 423
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 5 | 0 | 1 | 2 |
-| 90d | 2026-09-25 | 0 | 1 | 5 | 0 | 1 | 2 |
-| last180d | 2026-06-27 | 0 | 2 | 5 | 0 | 1 | 6 |
-| 360d | 2025-12-29 | 0 | 6 | 5 | 1 | 4 | 12 |
-| last720d | 2025-01-03 | 0 | 7 | 5 | 10 | 5 | 37 |
+| 30d | 2026-11-25 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 6 | 0 | 1 | 2 |
+| 90d | 2026-09-26 | 0 | 0 | 6 | 0 | 1 | 2 |
+| last180d | 2026-06-28 | 0 | 2 | 6 | 0 | 1 | 6 |
+| 360d | 2025-12-30 | 0 | 6 | 6 | 1 | 4 | 12 |
+| last720d | 2025-01-04 | 0 | 7 | 6 | 10 | 5 | 37 |
 
 ## Improve this data
 
@@ -67,4 +57,4 @@ Install metadata for awk lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:56:23Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:53:44Z._
