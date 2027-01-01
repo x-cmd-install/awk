@@ -26,13 +26,13 @@ x install awk
 
 ## OpenSSF Scorecard 评分
 
-总评分: **3.9 / 10**
+总评分: **3.8 / 10**
 
 评分最低的几项:
 
-- **Dangerous-Workflow** (-1/10) — no workflows found
-- **Token-Permissions** (-1/10) — No tokens found
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (3/10) — Found 8/23 approved changesets -- score normalized to 3
+- **Dangerous-Workflow** (-1/10) — no workflows found
 
 ## 源代码
 
@@ -41,7 +41,7 @@ x install awk
 
 ## 流行度
 
-- **Star**: 2,251 · **Fork**: 186 · **开放 issue**: 125 · **贡献者**: 24
+- **Star**: 2,250 · **Fork**: 187 · **开放 issue**: 125 · **贡献者**: 24
 
 ## 累计统计
 
@@ -51,12 +51,12 @@ x install awk
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 5 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 9 | 1 | 0 | 2 |
-| 90d | 2026-10-02 | 0 | 0 | 9 | 1 | 0 | 2 |
-| last180d | 2026-07-04 | 0 | 2 | 9 | 1 | 0 | 6 |
-| 360d | 2026-01-05 | 0 | 6 | 9 | 2 | 3 | 12 |
-| last720d | 2025-01-10 | 0 | 7 | 9 | 10 | 4 | 30 |
+| 30d | 2026-12-02 | 0 | 0 | 5 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 9 | 1 | 0 | 2 |
+| 90d | 2026-10-03 | 0 | 0 | 9 | 1 | 0 | 2 |
+| last180d | 2026-07-05 | 0 | 2 | 9 | 1 | 0 | 6 |
+| 360d | 2026-01-06 | 0 | 6 | 9 | 2 | 3 | 12 |
+| last720d | 2025-01-11 | 0 | 7 | 9 | 10 | 4 | 30 |
 
 ## 改进这些数据
 
@@ -67,4 +67,4 @@ awk 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:16:38Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:44:28Z._

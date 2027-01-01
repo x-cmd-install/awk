@@ -26,13 +26,13 @@ Total: **34,764** lines of code across **59** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **3.9 / 10**
+Overall score: **3.8 / 10**
 
 Lowest-scoring checks:
 
-- **Dangerous-Workflow** (-1/10) — no workflows found
-- **Token-Permissions** (-1/10) — No tokens found
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (3/10) — Found 8/23 approved changesets -- score normalized to 3
+- **Dangerous-Workflow** (-1/10) — no workflows found
 
 ## Source
 
@@ -41,7 +41,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,251 · **Forks**: 186 · **Open issues**: 125 · **Contributors**: 24
+- **Stars**: 2,250 · **Forks**: 187 · **Open issues**: 125 · **Contributors**: 24
 
 ## Totals (cumulative)
 
@@ -51,12 +51,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 5 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 9 | 1 | 0 | 2 |
-| 90d | 2026-10-02 | 0 | 0 | 9 | 1 | 0 | 2 |
-| last180d | 2026-07-04 | 0 | 2 | 9 | 1 | 0 | 6 |
-| 360d | 2026-01-05 | 0 | 6 | 9 | 2 | 3 | 12 |
-| last720d | 2025-01-10 | 0 | 7 | 9 | 10 | 4 | 30 |
+| 30d | 2026-12-02 | 0 | 0 | 5 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 9 | 1 | 0 | 2 |
+| 90d | 2026-10-03 | 0 | 0 | 9 | 1 | 0 | 2 |
+| last180d | 2026-07-05 | 0 | 2 | 9 | 1 | 0 | 6 |
+| 360d | 2026-01-06 | 0 | 6 | 9 | 2 | 3 | 12 |
+| last720d | 2025-01-11 | 0 | 7 | 9 | 10 | 4 | 30 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for awk lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:16:36Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:44:26Z._
